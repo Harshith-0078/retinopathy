@@ -1,0 +1,7 @@
+# Stronger phone-sized model. Run only once the baseline looks sane.
+name: main_efflite2
+model: tf_efficientnet_lite2
+image_size: 512
+batch_size: 16        # per GPU
+epochs: 25
+lr: 0.0003

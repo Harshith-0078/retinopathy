@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project: never commit medical images, model files or run outputs
+data/
+runs/
+*.pt
+.ruff_cache/

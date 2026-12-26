@@ -1,0 +1,7 @@
+# Quick, small model. Its job is to prove the pipeline and set the score to beat.
+name: baseline_mnv3
+model: mobilenetv3_large_100
+image_size: 384
+batch_size: 32        # per GPU
+epochs: 15
+lr: 0.0005

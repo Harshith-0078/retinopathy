@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+pythonpath = ["src", "tools", "tests"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]  # generated from tools/build_notebook.py
